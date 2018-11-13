@@ -9,23 +9,6 @@ You should have access to any of our public servers from within the departmental
 ssh 192.168.64.111
 ```
 
-### Windows Servers
-
-DoC runs a Windows server that anyone can login to using remote
-desktop (RDP), with, most importantly, MS Office.
-
-It's officially documented here: https://www.doc.ic.ac.uk/csg/guides/remoteaccess/wints
-
-To login use
-
-```
-rdesktop -z -u <USERNAME> -d WIN -g 1280x1024 ts
-```
-
-__Note__:
-
-  1. the domain is "WIN" (alternatively, prefix your username with "WIN\<USERNAME>")
-  2. AFAIK this ts server is only accessible within IC, so you have to go through shell
 
 ### Using X2Go
 
