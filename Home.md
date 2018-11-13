@@ -52,6 +52,8 @@ NX (X2Go):
 4. Servers can only be installed on Unix servers, for Windows/Mac there are only clients (no servers)
 5. On Mac computers, installation of the X2Go client is a bit more work than on Windows and Linux, and usage can also be a little slower.
 
+### Thank you
+
 
 Then you can connect to the remote machine by doubling the profile.
 
