@@ -9,7 +9,7 @@ You should have access to any of our public servers from within the departmental
 ssh 192.168.64.111
 ```
 
-For Window machine, using Putty instead.
+For Window machine, using Putty instead. You can find it in main page: https://github.com/wdlctc/Fudan-310/
 
 ### Using X2Go
 
