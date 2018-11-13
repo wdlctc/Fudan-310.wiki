@@ -27,6 +27,32 @@ After the installation, you have to create a local profile with the following st
 4. Select `XFCE` as `Session type`.
 5. Click `OK`.
 
+### VNC vs X2Go
+
+X2Go uses the NX protocol, and VNC the RFB protocol. This makes for different properties and advantages of each approach.
+
+The VNC protocol is pixel based. This can make it a bit slow. One advantage is that it is widely used, and several available remote desktop products use this network protocol. This means that you may use any VNC viewer (client) to connect to a system that offers remote access with the VNC protocol.
+
+The NX protocol (used by X2Go) has a better understanding of the underlying graphic layout than VNC (which is pixel-based). Therefore, it is often more efficient (faster).
+
+In summary:
+
+VNC:
+
+    inherent support of different platforms: you can install it on Unix and Windows servers
+    is widely used, hence there is a large number of tools
+    is slow
+    is inherently insecure, it takes a bit more work to set up a secure connection
+
+NX (X2Go):
+
+    is fast
+    easily integrates with security plugins
+    there are not many well-maintained servers and clients available (X2Go is one of the few)
+    Servers can only be installed on Unix servers, for Windows/Mac there are only clients (no servers)
+    On Mac computers, installation of the X2Go client is a bit more work than on Windows and Linux, and usage can also be a little slower.
+
+
 Then you can connect to the remote machine by doubling the profile.
 
 Note that this connection only works if you are in the Fudan network.
