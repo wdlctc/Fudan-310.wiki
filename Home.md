@@ -9,6 +9,7 @@ You should have access to any of our public servers from within the departmental
 ssh 192.168.64.111
 ```
 
+For Window machine, using Putty instead.
 
 ### Using X2Go
 
