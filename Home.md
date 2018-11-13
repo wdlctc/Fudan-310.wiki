@@ -39,18 +39,18 @@ In summary:
 
 VNC:
 
-inherent support of different platforms: you can install it on Unix and Windows servers
-is widely used, hence there is a large number of tools
-is slow
-is inherently insecure, it takes a bit more work to set up a secure connection
+1. inherent support of different platforms: you can install it on Unix and Windows servers
+2. is widely used, hence there is a large number of tools
+3. is slow
+4. is inherently insecure, it takes a bit more work to set up a secure connection
 
 NX (X2Go):
 
-is fast
-easily integrates with security plugins
-there are not many well-maintained servers and clients available (X2Go is one of the few)
-Servers can only be installed on Unix servers, for Windows/Mac there are only clients (no servers)
-On Mac computers, installation of the X2Go client is a bit more work than on Windows and Linux, and usage can also be a little slower.
+1. is fast
+2. easily integrates with security plugins
+3. there are not many well-maintained servers and clients available (X2Go is one of the few)
+4. Servers can only be installed on Unix servers, for Windows/Mac there are only clients (no servers)
+5. On Mac computers, installation of the X2Go client is a bit more work than on Windows and Linux, and usage can also be a little slower.
 
 
 Then you can connect to the remote machine by doubling the profile.
