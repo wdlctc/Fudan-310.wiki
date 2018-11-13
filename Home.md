@@ -6,19 +6,10 @@ Welcome to the Fudan-310 wiki!
 You should have access to any of our public servers from within the departmental network. For example
 
 ```
-ssh shell4.doc.ic.ac.uk
+ssh 192.168.64.111
 ssh cccad1
 ```
 
-If your account has just been created we advise that you change the
-default password (which you will have received in a separate e-mail).
-
-If you are using any graphical utilities (e.g. MaxIDE), then you
-must '''enable X forwarding (-X)''':
-
-```
-ssh -X shell4.doc.ic.ac.uk
-ssh -X cccad1
 ```
 
 ### Windows Servers
