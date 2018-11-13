@@ -26,6 +26,6 @@ After the installation, you have to create a local profile with the following st
 4. Select `XFCE` as `Session type`.
 5. Click `OK`.
 
-Then you can connect to the remote machine by doubling the profile. It should prompt for your CC group passwor
+Then you can connect to the remote machine by doubling the profile.
 
-Note that this connection only works if you are in the College network.
+Note that this connection only works if you are in the Fudan network.
