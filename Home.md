@@ -63,7 +63,7 @@ config = tf.ConfigProto()
 config.gpu_options.allow_growth = True 
 session = tf.Session(config = config,..)
 ```
-It specifies the GPU for tensorflow using, AND DO NOT USE GPU IN USE! Otherwise you may get error like CUDA_ERROR_OUT_OF_MEMORY.
+It specifies the GPU for tensorflow, AND DO NOT USE GPU USED BY OTHER! Otherwise you may get error like CUDA_ERROR_OUT_OF_MEMORY.
 
 ### Thank you
 
