@@ -52,6 +52,19 @@ NX (X2Go):
 4. Servers can only be installed on Unix servers, for Windows/Mac there are only clients (no servers)
 5. On Mac computers, installation of the X2Go client is a bit more work than on Windows and Linux, and usage can also be a little slower.
 
+### Using tensorflow
+
+Please set environment variables in the notebook using os.environ. Do the following before initializing TensorFlow to limit TensorFlow to first GPU.
+
+```
+import os
+os.environ["CUDA_VISIBLE_DEVICES"]="0"
+config = tf.ConfigProto()
+config.gpu_options.allow_growth = True 
+session = tf.Session(config = config,..)
+```
+It specifies the GPU for tensorflow using, AND DO NOT USE GPU IN USE! Otherwise you may get CUDA_ERROR_OUT_OF_MEMORY.
+
 ### Thank you
 
 
